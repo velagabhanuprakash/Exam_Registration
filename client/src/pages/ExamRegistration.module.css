@@ -1,0 +1,44 @@
+.title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.examInfo {
+  background: var(--color-surface);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+}
+
+.examInfo h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.examInfo p {
+  margin: 0.25rem 0;
+  font-size: 0.9375rem;
+}
+
+.form {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.alert {
+  padding: 0.75rem;
+  background: #fef2f2;
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
